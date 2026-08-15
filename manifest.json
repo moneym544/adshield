@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AdShield",
+  "version": "1.0.0",
+  "description": "Secure, fast, ad-free browsing. Blocks ads and trackers with a host-list and content-filtering rules.",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "webRequest",
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "app.js"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "AdShield"
+  }
+}
